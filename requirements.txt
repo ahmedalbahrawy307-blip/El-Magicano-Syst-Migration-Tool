@@ -1,0 +1,2 @@
+# Core dependencies are handled in build.bat
+# No additional requirements needed as all used libraries are built into Python

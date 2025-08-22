@@ -1,0 +1,9 @@
+{
+    "default_mappings": {
+        "student": {
+            "old_name": "name",
+            "new_name": "full_name"
+        }
+    },
+    "transformations": {}
+}
